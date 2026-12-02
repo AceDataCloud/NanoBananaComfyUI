@@ -21,7 +21,7 @@ Model availability, resolution limits, and pricing can differ. Check the current
 
 ## Current version and install source
 
-This source version is **0.1.4** and bundles the Nano Banana product icon. Check [GitHub Releases](https://github.com/AceDataCloud/NanoBananaComfyUI/releases) for its author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.3** is Active; an author ZIP is not a Registry approval.
+This source version is **0.1.5** and bundles the Nano Banana product icon. Check [GitHub Releases](https://github.com/AceDataCloud/NanoBananaComfyUI/releases) for its author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.3** is Active; an author ZIP is not a Registry approval.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/nano-banana/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
