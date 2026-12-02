@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4 — 2026-12-02
+
+- Bundle the Nano Banana product icon already used by the Registry card.
+- Distinguish the author ZIP from the existing Registry version.
+
 ## 0.1.2 — 2026-10-19
 
 - Fix stale pending results by refreshing read-only task lookups on every execution.
