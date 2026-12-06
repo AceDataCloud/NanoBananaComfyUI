@@ -58,9 +58,7 @@ On the **General Application** card, select **Create API Key** first if no key a
 
 ![Ace Applications: copy token or open Manage Keys](../docs/images/get-api-key-en.png)
 
-![Ace Create Key dialog](../docs/images/create-api-key-en.png)
-
-These masked **2026-10-08** Ace Console screenshots are reused from SunoDify. The example credential name in the second image is `Dify tutorial`; name yours `ComfyUI`. No credential was created by this guide update. Paste only the token into **the environment of the process that launches ComfyUI** (`ACEDATACLOUD_API_KEY`), then restart. There is no ComfyUI API Key textbox in these nodes; do not paste it into prompt/JSON widgets or the workflow file. An unrelated terminal export does not configure an already-running Desktop process.
+This masked **2026-10-08** Ace Console screenshot is reused from SunoDify. Name the key `ComfyUI`. No credential was created by this guide update. Paste only the token into **the environment of the process that launches ComfyUI** (`ACEDATACLOUD_API_KEY`), then restart. There is no ComfyUI API Key textbox in these nodes; do not paste it into prompt/JSON widgets or the workflow file. An unrelated terminal export does not configure an already-running Desktop process.
 
 1. Sign in to [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananacomfyui_readme_en_api_key). The page prepares the **General Application** card automatically.
 2. Check that your account has access to this service. A service-specific key is limited to that service. If the **General Application** card has no key, select **Create API Key** first. Then click the copy button beside **API KEY**, or choose **Manage Keys → Create** for a separate key named `ComfyUI`.

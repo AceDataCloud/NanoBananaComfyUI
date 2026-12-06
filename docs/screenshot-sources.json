@@ -24,14 +24,6 @@
       "limits": "Existing Ace Applications screenshot reused from SunoDify. Key, balance and application ID were masked before capture. No credentials are shown or created here.",
       "edits": "none; copied original bytes",
       "sha256": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7"
-    },
-    {
-      "file": "docs/images/create-api-key-en.png",
-      "source_url": "https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png",
-      "date": "2026-10-08",
-      "limits": "Existing cancelled Create Key dialog screenshot. The sample name says Dify tutorial; choose ComfyUI instead. It is not a ComfyUI secret-entry UI.",
-      "edits": "none; copied original bytes",
-      "sha256": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da"
     }
   ],
   "privacy": "Never include API keys in workflows, screenshots or issue reports.",

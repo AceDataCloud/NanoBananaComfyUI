@@ -37,9 +37,7 @@
 
 ![Ace 应用页：复制 Token 或管理 Key](images/get-api-key-en.png)
 
-![Ace 创建 Key 对话框](images/create-api-key-en.png)
-
-以上是 **2026-10-08** 的真实脱敏 Ace 控制台原图，复用自 SunoDify；第二图示例名为 `Dify tutorial`，此处请命名为 `ComfyUI`。本次未创建凭据。Token 只配在**启动 ComfyUI 的进程环境变量** `ACEDATACLOUD_API_KEY` 中并重启；节点没有图示的 Key 输入框，不要贴进提示词、JSON 参数或工作流文件。其他终端的 export 不会配置已经运行的 Desktop 进程。
+以上是 **2026-10-08** 的真实脱敏 Ace 控制台原图，复用自 SunoDify；本次未创建凭据。Token 只配在**启动 ComfyUI 的进程环境变量** `ACEDATACLOUD_API_KEY` 中并重启；节点没有图示的 Key 输入框，不要贴进提示词、JSON 参数或工作流文件。其他终端的 export 不会配置已经运行的 Desktop 进程。
 
 1. 登录 [Ace Data Cloud → 应用](https://platform.acedata.cloud/console/applications?utm_source=comfyui&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananacomfyui_readme_zh_cn_api_key)。页面会自动准备好**通用应用**卡片。
 2. 确认账号有权使用本节点的服务；单服务应用的 Key 只限该服务。若**通用应用**卡片尚无 Key，先选择**创建 API Key**，然后点击 **API KEY** 旁的复制按钮。需要独立 Key 时，选择**管理密钥 → 创建**，命名为 `ComfyUI`。
